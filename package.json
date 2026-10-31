@@ -43,13 +43,13 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "eslint": "^9.39.5",
-    "happy-dom": "^20.8.4",
-    "neostandard": "^0.13.0",
-    "vitest": "^4.1.0"
+    "eslint": "^10.13.0",
+    "happy-dom": "^21.0.4",
+    "neostandard": "^0.14.1",
+    "vitest": "^5.0.5"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.13.0"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
