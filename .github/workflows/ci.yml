@@ -36,6 +36,8 @@ jobs:
 
       - run: npm run lint
 
+      - run: npm run changelog:validate
+
   test:
     runs-on: ubuntu-latest
     strategy:

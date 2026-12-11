@@ -38,11 +38,14 @@
     "style.css"
   ],
   "scripts": {
+    "changelog": "flatlog",
+    "changelog:validate": "flatlog validate",
     "format": "eslint --fix",
     "lint": "eslint",
     "test": "vitest run"
   },
   "devDependencies": {
+    "@nilambar/flatlog": "^3.0.0",
     "eslint": "^10.13.0",
     "happy-dom": "^21.0.4",
     "neostandard": "^0.14.1",

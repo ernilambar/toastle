@@ -1,5 +1,8 @@
 # Changelog
 
+## X.X.X - YYYY-MM-DD
+- Changed: Validate changelog with `flatlog` 3.
+
 ## 2.1.0 - 2026-03-25
 - Added: Global `globalThis` registry so duplicate bundles share stack.
 
